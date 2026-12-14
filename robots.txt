@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imperia23.ru/sitemap.xml
